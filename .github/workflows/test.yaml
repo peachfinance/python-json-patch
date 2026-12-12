@@ -2,6 +2,10 @@ name: Python package
 
 on: [push]
 
+# The job only checks out the code and runs the tests.
+permissions:
+  contents: read
+
 jobs:
   build:
 
